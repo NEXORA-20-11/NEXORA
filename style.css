@@ -220,16 +220,11 @@ footer {
   }
   }
   
-
-
 .product-image {
-  display: block;
   width: 100%;
-  max-width: 320px;
   height: 220px;
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
   border-radius: 12px;
-  margin: 0 auto 20px;
+  margin-bottom: 20px;
   background: #eaf3fb;
-}
+  }
