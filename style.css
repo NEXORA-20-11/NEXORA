@@ -221,11 +221,15 @@ footer {
   }
   
 
+
 .product-image {
+  display: block;
   width: 100%;
+  max-width: 320px;
   height: 220px;
-  object-fit: contain;
+  object-fit: cover;
+  object-position: center;
   border-radius: 12px;
-  margin-bottom: 20px;
+  margin: 0 auto 20px;
   background: #eaf3fb;
 }
