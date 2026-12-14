@@ -233,3 +233,20 @@ footer {
   background: #eaf3fb;
   }
 
+
+.product {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.product .product-image {
+  display: block;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  object-fit: contain;
+  margin: 0 auto 20px;
+  border-radius: 12px;
+}
