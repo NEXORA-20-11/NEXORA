@@ -408,111 +408,133 @@ footer {
   font-size: 12px;
   }
 
+  
+/* NEXORA PREMIUM TASBEEH DESIGN */
+
 .tasbeeh-section {
-  padding: 65px 20px;
-  text-align: center;
-  background: #fffdf8;
-  color: #29251e;
+  background: linear-gradient(180deg, #fffdf8 0%, #f8f1e3 100%) !important;
+  padding: 75px 18px !important;
+  text-align: center !important;
+  color: #46371f !important;
 }
 
 .tasbeeh-section h2 {
-  color: #ae8738;
-  font-size: 28px;
+  color: #b18a3c !important;
+  font-size: 30px !important;
+  font-weight: 800 !important;
+  margin-bottom: 12px !important;
 }
 
 .tasbeeh-subtitle {
-  color: #95866c;
+  color: #98845f !important;
+  font-size: 15px !important;
+  margin-bottom: 35px !important;
 }
 
 .tasbeeh-card {
-  max-width: 430px;
-  margin: 30px auto;
-  padding: 25px;
-  background: white;
-  border: 1px solid #e8d8b5;
-  border-radius: 24px;
-  box-shadow: 0 10px 35px #a77b2c18;
+  max-width: 440px !important;
+  margin: 0 auto !important;
+  padding: 32px 25px !important;
+  background: #ffffff !important;
+  border: 1px solid #d8bd80 !important;
+  border-radius: 28px !important;
+  box-shadow: 0 18px 50px rgba(151, 112, 42, 0.15) !important;
 }
 
 .tasbeeh-card label {
-  display: block;
-  text-align: right;
-  margin: 18px 0 8px;
-  color: #98732f;
+  display: block !important;
+  text-align: right !important;
+  color: #a17a32 !important;
+  font-weight: bold !important;
+  margin: 20px 0 9px !important;
 }
 
 .tasbeeh-card select,
 .tasbeeh-card input {
-  width: 100%;
-  padding: 13px;
-  border: 1px solid #dfc995;
-  border-radius: 12px;
-  background: #fffdf8;
-  font-size: 16px;
+  width: 100% !important;
+  padding: 15px !important;
+  border: 1px solid #dfc995 !important;
+  border-radius: 13px !important;
+  background: #fffdf8 !important;
+  color: #554326 !important;
+  font-size: 16px !important;
 }
 
 #dhikrText {
-  color: #a77c2e;
-  font-size: 25px;
-  margin-top: 30px;
+  color: #a77b2c !important;
+  font-size: 28px !important;
+  font-weight: bold !important;
+  margin: 35px 0 20px !important;
 }
 
 .tasbeeh-count {
-  color: #b18a3c;
-  font-size: 45px;
-  font-weight: bold;
+  color: #b18a3c !important;
+  font-size: 55px !important;
+  font-weight: 800 !important;
+  margin: 10px 0 !important;
+}
+
+.tasbeeh-card > p {
+  color: #98845f !important;
 }
 
 .tasbeeh-progress {
-  height: 12px;
-  background: #eee7d9;
-  border-radius: 20px;
-  overflow: hidden;
-  margin: 25px 0;
+  height: 13px !important;
+  background: #eee5d1 !important;
+  border-radius: 30px !important;
+  overflow: hidden !important;
+  margin: 28px 0 !important;
 }
 
 #progress {
-  width: 0%;
-  height: 100%;
-  background: linear-gradient(90deg,#d9bd79,#a77b2c);
-  transition: width .2s;
+  height: 100% !important;
+  background: linear-gradient(90deg, #e6ce91, #a77b2c) !important;
+  border-radius: 30px !important;
+  transition: width .25s ease !important;
 }
 
 .tasbeeh-button {
-  width: 145px;
-  height: 145px;
-  border: 5px solid #ead8ad;
-  border-radius: 50%;
-  background: linear-gradient(145deg,#d7b66e,#a77a2e);
-  color: white;
-  font-size: 20px;
-  cursor: pointer;
+  width: 155px !important;
+  height: 155px !important;
+  border: 6px solid #f0e2c2 !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #dfc17b, #a77b2c) !important;
+  color: white !important;
+  font-size: 21px !important;
+  font-weight: bold !important;
+  box-shadow: 0 12px 28px rgba(167, 123, 44, .3) !important;
+  cursor: pointer !important;
 }
 
 .tasbeeh-button:active {
-  transform: scale(.94);
+  transform: scale(.95) !important;
+}
+
+.tasbeeh-button:disabled {
+  opacity: .6 !important;
 }
 
 .tasbeeh-options {
-  display: flex;
-  gap: 8px;
-  margin-top: 12px;
+  display: flex !important;
+  gap: 10px !important;
+  margin-top: 14px !important;
 }
 
 .tasbeeh-options button,
 .tasbeeh-reset {
-  padding: 11px;
-  border: 1px solid #dfc995;
-  border-radius: 10px;
-  background: white;
-  color: #98732f;
-  cursor: pointer;
+  border: 1px solid #d8bd80 !important;
+  border-radius: 12px !important;
+  background: #fffaf0 !important;
+  color: #98732f !important;
+  padding: 12px !important;
+  cursor: pointer !important;
 }
 
 .tasbeeh-options button {
-  flex: 1;
+  flex: 1 !important;
 }
 
 .tasbeeh-reset {
-  margin-top: 15px;
-    }
+  margin-top: 20px !important;
+  padding: 13px 25px !important;
+  }
