@@ -263,5 +263,77 @@ playBtn.addEventListener("click", async () => {
   
 
   </script>
+  
+<script>
+const tasbeehCount = document.getElementById("count");
+const tasbeehTarget = document.getElementById("targetInput");
+const tasbeehTargetLabel = document.getElementById("targetLabel");
+const tasbeehProgress = document.getElementById("progress");
+const tasbeehTap = document.getElementById("tapButton");
+const tasbeehReset = document.getElementById("resetButton");
+const tasbeehMessage = document.getElementById("message");
+const tasbeehSelect = document.getElementById("dhikrSelect");
+const tasbeehText = document.getElementById("dhikrText");
+
+if (tasbeehCount && tasbeehTarget && tasbeehTap &&
+    tasbeehReset && tasbeehProgress && tasbeehTargetLabel &&
+    tasbeehMessage && tasbeehSelect && tasbeehText) {
+
+  let count = 0;
+  let target = 1000;
+
+  function updateTasbeeh() {
+    tasbeehCount.textContent = count;
+    tasbeehTargetLabel.textContent = target;
+
+    const percent = Math.min((count / target) * 100, 100);
+    tasbeehProgress.style.width = percent + "%";
+
+    tasbeehTap.disabled = count >= target;
+    tasbeehMessage.textContent =
+      count >= target ? "ما شاء الله! اكتمل هدفك." : "";
+  }
+
+  tasbeehTap.addEventListener("click", function() {
+    if (count < target) {
+      count++;
+      updateTasbeeh();
+    }
+  });
+
+  tasbeehTarget.addEventListener("change", function() {
+    const value = Number(tasbeehTarget.value);
+
+    if (!Number.isInteger(value) || value < 1 || value > 1000000) {
+      alert("اختر رقمًا من 1 إلى 1000000");
+      tasbeehTarget.value = target;
+      return;
+    }
+
+    target = value;
+    updateTasbeeh();
+  });
+
+  document.querySelectorAll("#tasbeeh [data-target]").forEach(button => {
+    button.addEventListener("click", function() {
+      target = Number(this.dataset.target);
+      tasbeehTarget.value = target;
+      updateTasbeeh();
+    });
+  });
+
+  tasbeehSelect.addEventListener("change", function() {
+    tasbeehText.textContent = this.value;
+  });
+
+  tasbeehReset.addEventListener("click", function() {
+    count = 0;
+    updateTasbeeh();
+  });
+
+  updateTasbeeh();
+}
+</script>
+  
 </body>
         </html>
