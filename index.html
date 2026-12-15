@@ -308,118 +308,184 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
   </div>
 </section>
 
+  
+<!-- NEXORA CUSTOMER REVIEWS -->
+<section class="nx-section" id="reviews">
+  <div class="nx-heading">
+    <span class="nx-tag">YOUR FEEDBACK MATTERS</span>
+    <h2>Customer Reviews</h2>
+    <p>Share your experience and help us improve NEXORA.</p>
+  </div>
+
+  <div class="nx-review-box">
+    <div class="nx-stars">★★★★★</div>
+    <h3>We'd love to hear from you!</h3>
+    <p>Purchased a product? Share your honest experience with us.</p>
+    <a class="nx-review-button"
+       href="https://docs.google.com/forms/d/e/1FAIpQLSc1eTJa8ohgsLlzWPhgUGGLyiIpwGZPLWSIZ7bpJQuWRlt-mA/viewform"
+       target="_blank" rel="noopener">
+       ★ Rate Your Experience
+    </a>
+    <small>Your feedback is valuable to us.</small>
+  </div>
+
+  <div class="nx-heading nx-opinions">
+    <h3>What Our Customers Say</h3>
+    <p>Customer opinions will appear here after they are reviewed.</p>
+  </div>
+</section>
+
 <!-- NEXORA FAQ -->
-<section class="nexora-faq" id="faq">
-  <h2>Frequently Asked Questions</h2>
-  <p class="section-subtitle">Everything you need to know</p>
+<section class="nx-section" id="faq">
+  <div class="nx-heading">
+    <span class="nx-tag">NEED HELP?</span>
+    <h2>Frequently Asked Questions</h2>
+    <p>Find answers to common questions about our products.</p>
+  </div>
 
-  <details>
-    <summary>How do I receive my digital product?</summary>
-    <p>Delivery instructions will be provided after a successful purchase.</p>
-  </details>
+  <div class="nx-faq-list">
+    <details>
+      <summary>How do I receive my digital product?</summary>
+      <p>Delivery instructions will be provided after a successful purchase.</p>
+    </details>
 
-  <details>
-    <summary>Can I use the products on my phone?</summary>
-    <p>Compatibility depends on the product. Please check its description before purchasing.</p>
-  </details>
+    <details>
+      <summary>Can I use the products on my phone?</summary>
+      <p>Compatibility depends on the product. Check its description before purchasing.</p>
+    </details>
 
-  <details>
-    <summary>Do I need Microsoft Excel?</summary>
-    <p>For Excel products, you need a compatible spreadsheet application.</p>
-  </details>
+    <details>
+      <summary>Do I need Microsoft Excel?</summary>
+      <p>For Excel products, you need Microsoft Excel or a compatible spreadsheet application.</p>
+    </details>
 
-  <details>
-    <summary>Can I get help if I have a problem?</summary>
-    <p>You can contact NEXORA support for assistance.</p>
-  </details>
+    <details>
+      <summary>Can I get help if I have a problem?</summary>
+      <p>You can contact NEXORA support for assistance.</p>
+    </details>
 
-  <details>
-    <summary>Are digital products refundable?</summary>
-    <p>Please check the store's refund policy before purchasing.</p>
-  </details>
+    <details>
+      <summary>Are digital products refundable?</summary>
+      <p>Please review the refund policy before purchasing.</p>
+    </details>
+  </div>
 </section>
 
 <style>
-.nexora-reviews,
-<style>
-.review-submit-button {
-  display: block;
-  width: fit-content;
-  margin: 25px auto;
+.nx-section {
+  max-width: 900px;
+  margin: 65px auto;
+  padding: 35px 20px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.nx-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.nx-tag {
+  color: #b58a36;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.nx-heading h2 {
+  color: #123b70;
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.nx-heading p {
+  color: #718096;
+  line-height: 1.7;
+}
+
+.nx-review-box {
+  text-align: center;
+  background: linear-gradient(145deg, #f7faff, #ffffff);
+  border: 1px solid #dce8f7;
+  border-radius: 18px;
+  padding: 35px 20px;
+  box-shadow: 0 8px 25px rgba(18,59,112,0.07);
+}
+
+.nx-stars {
+  color: #d6a63b;
+  font-size: 30px;
+  letter-spacing: 5px;
+}
+
+.nx-review-box h3,
+.nx-opinions h3 {
+  color: #123b70;
+  font-size: 21px;
+}
+
+.nx-review-box p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+.nx-review-button {
+  display: inline-block;
+  margin: 18px auto;
   padding: 15px 28px;
   background: #123b70;
-  color: white;
+  color: #fff;
   text-decoration: none;
-  border-radius: 12px;
+  border-radius: 10px;
   font-weight: bold;
   transition: 0.2s;
 }
-.review-submit-button:hover {
+
+.nx-review-button:hover {
   background: #1c5598;
   transform: translateY(-2px);
 }
-</style>
-.nexora-faq {
-  max-width: 900px;
-  margin: 55px auto;
-  padding: 35px 20px;
-  text-align: center;
-  font-family: Arial, sans-serif;
-}
 
-.nexora-reviews h2,
-.nexora-faq h2 {
-  color: #123b70;
-  font-size: 28px;
-  margin-bottom: 10px;
-}
-
-.section-subtitle {
+.nx-review-box small {
+  display: block;
   color: #718096;
-  margin-bottom: 28px;
 }
 
-.review-card {
-  background: #f7faff;
-  border: 1px solid #dce8f7;
-  border-radius: 16px;
-  padding: 25px;
-  color: #334155;
+.nx-opinions {
+  margin-top: 45px;
 }
 
-.review-stars {
-  color: #d6a63b;
-  font-size: 25px;
-  letter-spacing: 4px;
-  margin-bottom: 12px;
-}
-
-.review-card span {
-  color: #718096;
-  font-size: 13px;
-}
-
-.nexora-faq details {
+.nx-faq-list details {
   background: #f7faff;
   border: 1px solid #dce8f7;
   border-radius: 12px;
-  margin: 12px 0;
-  padding: 18px 20px;
-  text-align: left;
+  margin: 13px 0;
+  padding: 19px;
 }
 
-.nexora-faq summary {
+.nx-faq-list summary {
   color: #123b70;
   font-weight: bold;
   cursor: pointer;
+  line-height: 1.6;
 }
 
-.nexora-faq details p {
+.nx-faq-list details p {
   color: #53657c;
-  line-height: 1.7;
+  line-height: 1.8;
   margin: 14px 0 0;
 }
-</style>
+
+@media (max-width: 600px) {
+  .nx-heading h2 {
+    font-size: 25px;
+  }
+  .nx-section {
+    padding: 25px 15px;
+  }
+}
+  </style>
+  
   
 </body>
         </html>
