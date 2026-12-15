@@ -538,3 +538,59 @@ footer {
   margin-top: 20px !important;
   padding: 13px 25px !important;
   }
+
+/* NEXORA - Elegant Dhikr Link */
+
+.dhikr-link {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  width: fit-content !important;
+  margin: 18px auto 28px !important;
+  padding: 10px 24px !important;
+  color: #b18a3c !important;
+  text-decoration: none !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  letter-spacing: .3px;
+  transition: all .3s ease !important;
+}
+
+.dhikr-icon {
+  display: grid !important;
+  place-items: center !important;
+  width: 43px !important;
+  height: 43px !important;
+  border: 1px solid #d8bd80 !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, #fffdf7, #f4ead2) !important;
+  color: #b18a3c !important;
+  font-size: 25px !important;
+  box-shadow: 0 5px 16px rgba(177,138,60,.16) !important;
+}
+
+.dhikr-line {
+  display: block !important;
+  width: 85px !important;
+  height: 2px !important;
+  border-radius: 10px !important;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #c49a48,
+    #ead7a6,
+    #c49a48,
+    transparent
+  ) !important;
+}
+
+.dhikr-link:hover {
+  transform: translateY(-3px) !important;
+  color: #8f6825 !important;
+}
+
+.dhikr-link:hover .dhikr-icon {
+  box-shadow: 0 7px 22px rgba(177,138,60,.3) !important;
+  }
