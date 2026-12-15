@@ -370,4 +370,40 @@ footer {
   font-size: 10px;
   letter-spacing: 2px;
     }
+.custom-player {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+}
 
+.play-btn {
+  width: 55px;
+  height: 55px;
+  min-width: 55px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  color: #123b66;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+}
+
+.player-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.progress-area input {
+  width: 100%;
+  accent-color: #54d6a0;
+  cursor: pointer;
+}
+
+.time-row {
+  display: flex;
+  justify-content: space-between;
+  color: #b9d5f1;
+  font-size: 12px;
+  }
