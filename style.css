@@ -407,3 +407,112 @@ footer {
   color: #b9d5f1;
   font-size: 12px;
   }
+
+.tasbeeh-section {
+  padding: 65px 20px;
+  text-align: center;
+  background: #fffdf8;
+  color: #29251e;
+}
+
+.tasbeeh-section h2 {
+  color: #ae8738;
+  font-size: 28px;
+}
+
+.tasbeeh-subtitle {
+  color: #95866c;
+}
+
+.tasbeeh-card {
+  max-width: 430px;
+  margin: 30px auto;
+  padding: 25px;
+  background: white;
+  border: 1px solid #e8d8b5;
+  border-radius: 24px;
+  box-shadow: 0 10px 35px #a77b2c18;
+}
+
+.tasbeeh-card label {
+  display: block;
+  text-align: right;
+  margin: 18px 0 8px;
+  color: #98732f;
+}
+
+.tasbeeh-card select,
+.tasbeeh-card input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dfc995;
+  border-radius: 12px;
+  background: #fffdf8;
+  font-size: 16px;
+}
+
+#dhikrText {
+  color: #a77c2e;
+  font-size: 25px;
+  margin-top: 30px;
+}
+
+.tasbeeh-count {
+  color: #b18a3c;
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.tasbeeh-progress {
+  height: 12px;
+  background: #eee7d9;
+  border-radius: 20px;
+  overflow: hidden;
+  margin: 25px 0;
+}
+
+#progress {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg,#d9bd79,#a77b2c);
+  transition: width .2s;
+}
+
+.tasbeeh-button {
+  width: 145px;
+  height: 145px;
+  border: 5px solid #ead8ad;
+  border-radius: 50%;
+  background: linear-gradient(145deg,#d7b66e,#a77a2e);
+  color: white;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.tasbeeh-button:active {
+  transform: scale(.94);
+}
+
+.tasbeeh-options {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.tasbeeh-options button,
+.tasbeeh-reset {
+  padding: 11px;
+  border: 1px solid #dfc995;
+  border-radius: 10px;
+  background: white;
+  color: #98732f;
+  cursor: pointer;
+}
+
+.tasbeeh-options button {
+  flex: 1;
+}
+
+.tasbeeh-reset {
+  margin-top: 15px;
+    }
