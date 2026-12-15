@@ -128,9 +128,23 @@
       </div>
     </div>
 
-    <audio controls preload="none">
-      <source src="welcome-en.mp3" type="audio/mpeg">
-    </audio>
+     <div class="custom-player">
+  <audio id="nexoraAudio" preload="metadata">
+    <source src="welcome-en.mp3" type="audio/mpeg">
+  </audio>
+
+  <button id="playBtn" class="play-btn" aria-label="Play audio">▶</button>
+
+  <div class="player-info">
+    <div class="progress-area">
+      <input id="progress" type="range" value="0" min="0" max="100">
+    </div>
+    <div class="time-row">
+      <span id="currentTime">0:00</span>
+      <span id="duration">0:00</span>
+    </div>
+  </div>
+     </div>
 
     <div class="recorder-footer">
       SMART TOOLS. BETTER LIFE.
