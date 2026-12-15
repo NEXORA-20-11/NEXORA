@@ -652,3 +652,48 @@ footer {
   transform: translateY(-4px) !important;
   box-shadow: 0 12px 30px rgba(174,135,56,.22) !important;
 }
+
+/* NEXORA LUXURY GOLD DHIKR BUTTON */
+
+.dhikr-gold-button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 12px !important;
+
+  width: 190px !important;
+  margin: 22px auto 30px !important;
+  padding: 15px 22px !important;
+
+  background: linear-gradient(
+    135deg,
+    #f4e2ad 0%,
+    #d6b35f 35%,
+    #b58a36 70%,
+    #e8cf91 100%
+  ) !important;
+
+  border: 1px solid #c6a45a !important;
+  border-radius: 13px !important;
+
+  color: #fffdf7 !important;
+  font-size: 19px !important;
+  font-weight: 800 !important;
+  text-decoration: none !important;
+
+  box-shadow:
+    0 5px 14px rgba(145, 105, 35, .20),
+    inset 0 1px 2px rgba(255,255,255,.65) !important;
+
+  transition: all .3s ease !important;
+}
+
+.dhikr-gold-symbol {
+  font-size: 23px !important;
+  color: #fff8df !important;
+}
+
+.dhikr-gold-button:hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 9px 22px rgba(145, 105, 35, .30) !important;
+}
