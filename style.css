@@ -594,3 +594,61 @@ footer {
 .dhikr-link:hover .dhikr-icon {
   box-shadow: 0 7px 22px rgba(177,138,60,.3) !important;
   }
+
+/* NEXORA PREMIUM GOLD DHIKR BUTTON */
+
+.dhikr-premium {
+  width: 145px !important;
+  margin: 22px auto 32px !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 9px !important;
+  text-decoration: none !important;
+  background: #ffffff !important;
+  padding: 17px 15px 13px !important;
+  border: 1px solid #e7d5aa !important;
+  border-radius: 18px !important;
+  box-shadow: 0 8px 25px rgba(174,135,56,.12) !important;
+  transition: .3s ease !important;
+}
+
+.dhikr-premium-icon {
+  width: 43px !important;
+  height: 43px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 50% !important;
+  color: #ffffff !important;
+  background: linear-gradient(145deg,#e0c47e,#a77b2c) !important;
+  font-size: 27px !important;
+  box-shadow: 0 4px 12px rgba(167,123,44,.25) !important;
+}
+
+.dhikr-premium-text {
+  color: #a77b2c !important;
+  font-size: 17px !important;
+  font-weight: bold !important;
+}
+
+.dhikr-premium-line {
+  display: block !important;
+  width: 90px !important;
+  height: 2px !important;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    #b18a3c,
+    #e8d5a5,
+    #b18a3c,
+    transparent
+  ) !important;
+  border-radius: 10px !important;
+}
+
+.dhikr-premium:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 30px rgba(174,135,56,.22) !important;
+}
