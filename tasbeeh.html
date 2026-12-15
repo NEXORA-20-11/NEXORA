@@ -1,0 +1,334 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مسبحة الذكر والاستغفار | NEXORA</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffdf8;
+  color: #29251e;
+}
+
+header {
+  padding: 22px 18px;
+  background: white;
+  border-bottom: 1px solid #eadfca;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #b28a39;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.home {
+  color: #9b762e;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+main {
+  max-width: 550px;
+  margin: 35px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+h1 {
+  color: #ae8738;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #8c806b;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e8d8b5;
+  border-radius: 24px;
+  padding: 25px 20px;
+  box-shadow: 0 10px 35px rgba(150, 115, 45, 0.09);
+}
+
+label {
+  display: block;
+  text-align: right;
+  color: #92702f;
+  font-weight: bold;
+  margin: 18px 0 8px;
+}
+
+select, input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dfc995;
+  border-radius: 12px;
+  background: #fffdf8;
+  font-size: 16px;
+  outline: none;
+}
+
+.dhikr {
+  font-size: 27px;
+  color: #a77c2e;
+  font-weight: bold;
+  margin: 30px 0 20px;
+}
+
+.counter {
+  font-size: 42px;
+  font-weight: bold;
+  color: #b18a3c;
+  direction: ltr;
+}
+
+.target-text {
+  color: #95866c;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+.progress-bg {
+  height: 12px;
+  background: #eee7d9;
+  border-radius: 20px;
+  margin: 25px 0;
+  overflow: hidden;
+}
+
+.progress {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, #d9bd79, #a77b2c);
+  border-radius: 20px;
+  transition: width 0.2s;
+}
+
+.tap-button {
+  width: 145px;
+  height: 145px;
+  border: 5px solid #ead8ad;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #d7b66e, #a77a2e);
+  color: white;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(160, 120, 45, 0.25);
+  transition: transform 0.15s;
+}
+
+.tap-button:active {
+  transform: scale(0.94);
+}
+
+.tap-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.quick-targets {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.quick-targets button {
+  flex: 1;
+  padding: 10px 4px;
+  border: 1px solid #dfc995;
+  border-radius: 10px;
+  background: white;
+  color: #98732f;
+  cursor: pointer;
+}
+
+.reset {
+  margin-top: 22px;
+  padding: 12px 25px;
+  border: 1px solid #d8c18f;
+  border-radius: 12px;
+  background: white;
+  color: #98732f;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.message {
+  color: #a77b2c;
+  font-weight: bold;
+  min-height: 24px;
+  margin-top: 18px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #a18d68;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 400px) {
+  h1 { font-size: 24px; }
+  .card { padding: 20px 14px; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">NEXORA</div>
+  <a class="home" href="index.html">العودة للرئيسية ←</a>
+</header>
+
+<main>
+  <h1>مسبحة الذكر والاستغفار</h1>
+  <p class="subtitle">اذكر الله واطمئن قلبك</p>
+
+  <div class="card">
+
+    <label for="dhikrSelect">اختر الذكر</label>
+    <select id="dhikrSelect">
+      <option>سبحان الله</option>
+      <option>الحمد لله</option>
+      <option>الله أكبر</option>
+      <option>أستغفر الله</option>
+      <option>لا إله إلا الله</option>
+      <option>سبحان الله وبحمده</option>
+      <option>اللهم صل وسلم على نبينا محمد</option>
+    </select>
+
+    <div class="dhikr" id="dhikrText">سبحان الله</div>
+
+    <div class="counter" id="count">0</div>
+    <div class="target-text">
+      من <span id="targetLabel">1000</span>
+    </div>
+
+    <div class="progress-bg">
+      <div class="progress" id="progress"></div>
+    </div>
+
+    <button class="tap-button" id="tapButton">
+      اضغط للذكر
+    </button>
+
+    <label for="targetInput">حدد هدفك الخاص</label>
+    <input
+      type="number"
+      id="targetInput"
+      min="1"
+      max="1000000"
+      value="1000"
+    >
+
+    <div class="quick-targets">
+      <button data-target="33">33</button>
+      <button data-target="100">100</button>
+      <button data-target="1000">1000</button>
+    </div>
+
+    <div class="message" id="message"></div>
+
+    <button class="reset" id="resetButton">
+      ↻ إعادة العداد
+    </button>
+
+  </div>
+</main>
+
+<footer>
+  NEXORA — SMART TOOLS. BETTER LIFE.
+</footer>
+
+<script>
+const countElement = document.getElementById("count");
+const targetInput = document.getElementById("targetInput");
+const targetLabel = document.getElementById("targetLabel");
+const progress = document.getElementById("progress");
+const tapButton = document.getElementById("tapButton");
+const resetButton = document.getElementById("resetButton");
+const message = document.getElementById("message");
+const dhikrSelect = document.getElementById("dhikrSelect");
+const dhikrText = document.getElementById("dhikrText");
+
+let count = 0;
+let target = 1000;
+
+function updateDisplay() {
+  countElement.textContent = count;
+  targetLabel.textContent = target;
+
+  const percentage = Math.min((count / target) * 100, 100);
+  progress.style.width = percentage + "%";
+
+  if (count >= target) {
+    message.textContent = "ما شاء الله! اكتمل هدفك.";
+    tapButton.disabled = true;
+  } else {
+    message.textContent = "";
+    tapButton.disabled = false;
+  }
+}
+
+tapButton.addEventListener("click", function() {
+  if (count < target) {
+    count++;
+    updateDisplay();
+  }
+});
+
+targetInput.addEventListener("change", function() {
+  const value = Number(targetInput.value);
+
+  if (!Number.isInteger(value) || value < 1 || value > 1000000) {
+    alert("اختر هدفاً بين 1 و 1000000.");
+    targetInput.value = target;
+    return;
+  }
+
+  target = value;
+  updateDisplay();
+});
+
+document.querySelectorAll("[data-target]").forEach(button => {
+  button.addEventListener("click", function() {
+    target = Number(this.dataset.target);
+    targetInput.value = target;
+    updateDisplay();
+  });
+});
+
+dhikrSelect.addEventListener("change", function() {
+  dhikrText.textContent = this.value;
+});
+
+resetButton.addEventListener("click", function() {
+  count = 0;
+  updateDisplay();
+});
+
+updateDisplay();
+</script>
+
+</body>
+  </html>
+                                                  
