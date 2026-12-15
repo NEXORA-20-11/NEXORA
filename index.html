@@ -201,6 +201,22 @@ progress.addEventListener("input", () => {
 audio.addEventListener("ended", () => {
   playBtn.textContent = "▶";
 });
+
+audio.addEventListener("error", () => {
+  alert("Audio file could not be loaded. Check the MP3 file name and location.");
+});
+
+playBtn.addEventListener("click", async () => {
+  if (audio.paused) {
+    try {
+      await audio.play();
+    } catch (error) {
+      alert("Could not play audio. Please check the MP3 file.");
+    }
+  }
+});
+  
+
   </script>
 </body>
         </html>
