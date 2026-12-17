@@ -697,3 +697,25 @@ footer {
   transform: translateY(-3px) !important;
   box-shadow: 0 9px 22px rgba(145, 105, 35, .30) !important;
 }
+.nexora-buy-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  padding: 16px 22px;
+  margin-top: 18px;
+  background: linear-gradient(135deg, #1769ff, #0645c5);
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 14px;
+  box-shadow: 0 7px 20px rgba(23, 105, 255, .25);
+  transition: .25s ease;
+}
+
+.nexora-buy-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(23, 105, 255, .35);
+}
