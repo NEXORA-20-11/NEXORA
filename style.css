@@ -719,3 +719,51 @@ footer {
   transform: translateY(-3px);
   box-shadow: 0 10px 25px rgba(23, 105, 255, .35);
 }
+/* NEXORA store layout — append these rules to your existing style.css */
+.store-heading{text-align:center;margin:0 auto 24px}
+.store-heading h2{margin:8px 0;color:#102f60;font-size:clamp(25px,4vw,34px)}
+.store-heading>p:last-child{margin:0 auto;color:#74849a}
+.store-search{max-width:760px;margin:24px auto 16px;display:flex;align-items:center;gap:12px;padding:5px 16px;border:2px solid #102f60;border-radius:13px;background:#fff;box-shadow:0 5px 18px rgba(16,47,96,.06)}
+.store-search span{font-size:29px;color:#102f60;line-height:1}
+.store-search input{width:100%;min-width:0;border:0;outline:0;background:transparent;padding:13px 4px;font:inherit;font-size:16px;color:#1d2d44}
+.store-categories{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:14px auto 28px}
+.category-chip{border:1px solid #d7e2f1;background:#fff;color:#183b70;border-radius:30px;padding:9px 17px;font:600 13px inherit;cursor:pointer}
+.category-chip.active,.category-chip:hover{background:#123b70;color:#fff;border-color:#123b70}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;align-items:stretch;max-width:1050px;margin:0 auto}
+.store-product-card{min-width:0;overflow:hidden;background:#fff;border:1px solid #e1e8f1;border-radius:18px;box-shadow:0 8px 25px rgba(18,59,112,.07);display:flex;flex-direction:column}
+.store-product-card[hidden]{display:none!important}
+.store-product-image{position:relative;display:block;overflow:hidden;background:#f1f6fc;aspect-ratio:1/1}
+.store-product-image img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s}
+.store-product-card:hover .store-product-image img{transform:scale(1.035)}
+.product-tag{position:absolute;left:12px;top:12px;background:rgba(255,255,255,.94);color:#123b70;border-radius:20px;padding:6px 10px;font-size:10px;font-weight:800;letter-spacing:.5px}
+.store-product-info{padding:17px;display:flex;flex-direction:column;flex:1}
+.product-category{font-size:10px!important;font-weight:800;letter-spacing:1px;color:#287fc1!important;margin:0 0 7px!important}
+.store-product-info h3{font-size:clamp(17px,2vw,21px);line-height:1.25;color:#102f60;margin:0 0 8px}
+.product-description{font-size:13px;line-height:1.6;margin:0 0 10px;color:#617287}
+.product-highlights{padding-left:17px;margin:0 0 15px;color:#40556d;font-size:12px;line-height:1.8}
+.store-product-bottom{margin-top:auto;padding-top:12px;border-top:1px solid #edf1f6;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.store-product-bottom strong{font-size:22px;color:#102f60;white-space:nowrap}
+.store-product-bottom small{font:500 10px Arial;color:#78889a}
+.store-buy-button{display:inline-flex;align-items:center;justify-content:center;gap:9px;background:linear-gradient(110deg,#1766e9,#0645bd);color:white!important;padding:11px 14px;border-radius:10px;font-size:13px;font-weight:800;white-space:nowrap}
+.store-buy-button span{font-size:17px}
+.store-delivery-note{text-align:center!important;font-size:10px!important;color:#8290a0!important;margin:9px 0 0!important}
+.no-products-found{text-align:center;margin:24px auto;color:#64748b}
+.store-product-details{max-width:1000px;margin:35px auto;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;background:#fff;border:1px solid #e2eaf3;border-radius:16px}
+.store-product-details img{width:100%;height:auto;display:block;border-radius:10px}
+.store-product-details h2{color:#123b70;margin:7px 0}
+.store-product-details p{font-size:14px}
+@media(max-width:520px){
+ .products{padding:30px 12px!important}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .store-product-info{padding:11px}
+ .store-product-info h3{font-size:15px}
+ .product-description{font-size:11px;line-height:1.45}
+ .product-highlights{font-size:10px;padding-left:14px;line-height:1.6}
+ .store-product-bottom{align-items:flex-start;flex-direction:column}
+ .store-product-bottom strong{font-size:20px}
+ .store-buy-button{width:100%;padding:10px 7px;font-size:12px}
+ .product-tag{left:7px;top:7px;font-size:8px;padding:5px 7px}
+ .store-search input{font-size:14px}
+ .store-product-details{margin:20px 12px;padding:14px;grid-template-columns:1fr}
+                    }
+                          
