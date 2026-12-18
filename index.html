@@ -43,41 +43,48 @@
   <p>NEXORA is a growing collection of thoughtfully designed digital products. We believe useful tools should feel simple, clear, and accessible — helping you turn everyday plans into steady progress.</p>
 </section>
 
-<section id="products" class="products">
-  <div class="store-heading">
-    <p class="eyebrow">THE NEXORA COLLECTION</p>
-    <h2>Discover digital products</h2>
-    <p>Useful tools for better everyday progress.</p>
+<section id="products" class="products nexora-store">
+  <div class="store-topline">
+    <div>
+      <span class="store-kicker">NEXORA DIGITAL STORE</span>
+      <h2>Discover our products</h2>
+      <p>Smart digital tools for your everyday life.</p>
+    </div>
+    <span class="store-count" id="storeCount">2 products</span>
   </div>
 
   <div class="store-search">
-    <span aria-hidden="true">⌕</span>
+    <span class="search-icon" aria-hidden="true">⌕</span>
     <input id="productSearch" type="search" placeholder="Search for a product..." aria-label="Search products">
+    <button id="clearSearch" type="button" aria-label="Clear search">×</button>
   </div>
 
-  <div class="store-categories" aria-label="Product categories">
-    <button class="category-chip active" type="button" data-filter="all">All products</button>
-    <button class="category-chip" type="button" data-filter="finance">Finance</button>
-    <button class="category-chip" type="button" data-filter="productivity">Productivity</button>
+  <div class="store-toolbar">
+    <div class="store-categories" aria-label="Product categories">
+      <button class="category-chip active" type="button" data-filter="all">All products</button>
+      <button class="category-chip" type="button" data-filter="finance">Finance</button>
+      <button class="category-chip" type="button" data-filter="productivity">Productivity</button>
+    </div>
+    <span class="store-sort-label">NEXORA COLLECTION</span>
   </div>
 
   <div class="product-grid" id="productGrid">
     <article class="store-product-card" data-category="finance" data-search="ultimate budget planner finance income expenses savings monthly budget excel">
       <a class="store-product-image" href="#budget-details" aria-label="View Ultimate Budget Planner details">
-        <img src="budget-planner.png" alt="NEXORA Ultimate Budget Planner">
+        <img src="budget-planner.png" alt="NEXORA Ultimate Budget Planner" loading="lazy">
         <span class="product-tag">DIGITAL DOWNLOAD</span>
       </a>
       <div class="store-product-info">
-        <p class="product-category">FINANCE · EXCEL WORKBOOK</p>
+        <p class="product-category">FINANCE TOOLS</p>
         <h3>Ultimate Budget Planner</h3>
-        <p class="product-description">Track income and expenses, plan your monthly budget, and follow your savings goals in one workbook.</p>
+        <p class="product-description">Take control of your money with a simple workbook for income, expenses, monthly budgets, and savings goals.</p>
         <ul class="product-highlights">
           <li>Income & expense tracker</li>
           <li>Monthly budget planner</li>
           <li>Savings goals tracker</li>
         </ul>
         <div class="store-product-bottom">
-          <strong>$2.50 <small>USD</small></strong>
+          <div class="store-price">$2.50 <small>USD</small></div>
           <a class="store-buy-button" href="https://alialareed.pocketsflow.com/checkout?productId=6b219bf1c88247b2f12f5850" target="_blank" rel="noopener">Buy Now <span>→</span></a>
         </div>
         <p class="store-delivery-note">Secure checkout · Digital product</p>
@@ -86,66 +93,76 @@
 
     <article class="store-product-card" data-category="productivity" data-search="ai productivity kits prompts planner project tracking study content writing pdf excel txt">
       <a class="store-product-image" href="#ai-details" aria-label="View AI Productivity Kits details">
-        <img src="ai-productivity-cover.png" alt="NEXORA AI Productivity Kits">
+        <img src="ai-productivity-cover.png" alt="NEXORA AI Productivity Kits" loading="lazy">
         <span class="product-tag">DIGITAL DOWNLOAD</span>
       </a>
       <div class="store-product-info">
-        <p class="product-category">PRODUCTIVITY · PDF + EXCEL + TXT</p>
+        <p class="product-category">PRODUCTIVITY TOOLS</p>
         <h3>AI Productivity Kits</h3>
-        <p class="product-description">Organize your tasks and projects with ready-to-use AI prompts, planning templates, and practical workflows.</p>
+        <p class="product-description">Plan your work, organize projects, and use AI tools more effectively with practical prompts and editable templates.</p>
         <ul class="product-highlights">
           <li>Ready-to-use AI prompt library</li>
           <li>Editable productivity planner</li>
           <li>Project tracking templates</li>
         </ul>
         <div class="store-product-bottom">
-          <strong>$3.99 <small>USD</small></strong>
+          <div class="store-price">$3.99 <small>USD</small></div>
           <a class="store-buy-button" href="https://alialareed.pocketsflow.com/checkout?productId=6b245c260d03a5da58aae3be" target="_blank" rel="noopener">Buy Now <span>→</span></a>
         </div>
         <p class="store-delivery-note">Secure checkout · Digital product</p>
       </div>
     </article>
   </div>
-  <p id="noProductsFound" class="no-products-found" hidden>No products found. Try another search.</p>
+  <div id="noProductsFound" class="no-products-found" hidden>
+    <strong>No products found</strong>
+    <p>Try a different search or category.</p>
+  </div>
 </section>
 
 <section class="store-product-details" id="budget-details">
-  <img src="budget-planner.png" alt="Ultimate Budget Planner preview">
-  <div><p class="eyebrow">PRODUCT DETAILS</p><h2>Ultimate Budget Planner</h2><p>One editable workbook to help you organize income, expenses, monthly budgets, and savings goals.</p></div>
+  <div class="detail-image"><img src="budget-planner.png" alt="Ultimate Budget Planner preview" loading="lazy"></div>
+  <div class="detail-copy"><span class="store-kicker">PRODUCT DETAILS</span><h2>Ultimate Budget Planner</h2><p>An editable digital workbook to help you organize your income, expenses, monthly budget, and savings goals.</p><a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b219bf1c88247b2f12f5850" target="_blank" rel="noopener">Get this product →</a></div>
 </section>
 
-<section class="store-product-details" id="ai-details">
-  <img src="ai-productivity-details.png" alt="What's included in AI Productivity Kits">
-  <div><p class="eyebrow">PRODUCT DETAILS</p><h2>AI Productivity Kits</h2><p>Includes a PDF guide, an editable Excel planner, a project tracker, and a text library of prompts for study, writing, learning, and content planning. AI services such as ChatGPT are not included.</p></div>
+<section class="store-product-details reverse" id="ai-details">
+  <div class="detail-image"><img src="ai-productivity-details.png" alt="AI Productivity Kits contents" loading="lazy"></div>
+  <div class="detail-copy"><span class="store-kicker">PRODUCT DETAILS</span><h2>AI Productivity Kits</h2><p>Includes a PDF guide, editable Excel planner, project tracker, and a text library of prompts for study, writing, learning, and content planning. AI subscriptions are not included.</p><a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b245c260d03a5da58aae3be" target="_blank" rel="noopener">Get this product →</a></div>
 </section>
 
 <script>
 (() => {
   const search = document.getElementById('productSearch');
+  const clear = document.getElementById('clearSearch');
   const cards = [...document.querySelectorAll('.store-product-card')];
   const chips = [...document.querySelectorAll('.category-chip')];
   const empty = document.getElementById('noProductsFound');
+  const count = document.getElementById('storeCount');
   let activeFilter = 'all';
 
   function filterProducts() {
     const term = search.value.trim().toLowerCase();
     let visible = 0;
     cards.forEach(card => {
-      const matchesText = card.dataset.search.includes(term) || card.innerText.toLowerCase().includes(term);
+      const text = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+      const matchesText = text.includes(term);
       const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
       const show = matchesText && matchesCategory;
       card.hidden = !show;
       if (show) visible++;
     });
     empty.hidden = visible !== 0;
+    count.textContent = visible + (visible === 1 ? ' product' : ' products');
+    clear.hidden = !term;
   }
 
   search.addEventListener('input', filterProducts);
+  clear.addEventListener('click', () => { search.value = ''; filterProducts(); search.focus(); });
   chips.forEach(chip => chip.addEventListener('click', () => {
     activeFilter = chip.dataset.filter;
     chips.forEach(item => item.classList.toggle('active', item === chip));
     filterProducts();
   }));
+  filterProducts();
 })();
 </script>
 
@@ -565,5 +582,5 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
   
   
 </body>
-  </html>
-  
+        </html>
+        
