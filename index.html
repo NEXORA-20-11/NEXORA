@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,14 +11,12 @@
 
 <header>
   <a href="#home" class="logo">NOVYRA</a>
-  
- 
-<a href="tasbeeh.html" class="dhikr-gold-button">
-  <span>✦</span>
-  <span>اذكر الله</span>
-</a>
-  
-  
+
+  <a href="tasbeeh.html" class="dhikr-gold-button">
+    <span>✦</span>
+    <span>اذكر الله</span>
+  </a>
+
   <nav>
     <a href="#products">Products</a>
     <a href="#about">About</a>
@@ -79,7 +76,7 @@
         <h3>Ultimate Budget Planner</h3>
         <p class="product-description">Take control of your money with a simple workbook for income, expenses, monthly budgets, and savings goals.</p>
         <ul class="product-highlights">
-          <li>Income & expense tracker</li>
+          <li>Income &amp; expense tracker</li>
           <li>Monthly budget planner</li>
           <li>Savings goals tracker</li>
         </ul>
@@ -92,7 +89,7 @@
     </article>
 
     <article class="store-product-card" data-category="productivity" data-search="ai productivity kits prompts planner project tracking study content writing pdf excel txt">
-      <a class="store-product-image" href="#ai-details" aria-label="View AI Productivity Kits details>
+      <a class="store-product-image" href="#ai-details" aria-label="View AI Productivity Kits details">
         <img src="novyra-ai-productivity(1).png" alt="NOVYRA AI Productivity Kits" loading="lazy">
         <span class="product-tag">DIGITAL DOWNLOAD</span>
       </a>
@@ -113,6 +110,7 @@
       </div>
     </article>
   </div>
+
   <div id="noProductsFound" class="no-products-found" hidden>
     <strong>No products found</strong>
     <p>Try a different search or category.</p>
@@ -120,51 +118,28 @@
 </section>
 
 <section class="store-product-details" id="budget-details">
-  <div class="detail-image"><img src="novyra-budget-planner.png" alt="Ultimate Budget Planner preview" loading="lazy"></div>
-  <div class="detail-copy"><span class="store-kicker">PRODUCT DETAILS</span><h2>Ultimate Budget Planner</h2><p>An editable digital workbook to help you organize your income, expenses, monthly budget, and savings goals.</p><a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b219bf1c88247b2f12f5850" target="_blank" rel="noopener">Get this product →</a></div>
+  <div class="detail-image">
+    <img src="novyra-budget-planner.png" alt="Ultimate Budget Planner preview" loading="lazy">
+  </div>
+  <div class="detail-copy">
+    <span class="store-kicker">PRODUCT DETAILS</span>
+    <h2>Ultimate Budget Planner</h2>
+    <p>An editable digital workbook to help you organize your income, expenses, monthly budget, and savings goals.</p>
+    <a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b219bf1c88247b2f12f5850" target="_blank" rel="noopener">Get this product →</a>
+  </div>
 </section>
 
 <section class="store-product-details reverse" id="ai-details">
-  <div class="detail-image"><img src="novyra-ai-details.png" alt="AI Productivity Kits contents" loading="lazy"></div>
-  <div class="detail-copy"><span class="store-kicker">PRODUCT DETAILS</span><h2>AI Productivity Kits</h2><p>Includes a PDF guide, editable Excel planner, project tracker, and a text library of prompts for study, writing, learning, and content planning. AI subscriptions are not included.</p><a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b245c260d03a5da58aae3be" target="_blank" rel="noopener">Get this product →</a></div>
+  <div class="detail-image">
+    <img src="ai-productivity-details.png" alt="AI Productivity Kits contents" loading="lazy">
+  </div>
+  <div class="detail-copy">
+    <span class="store-kicker">PRODUCT DETAILS</span>
+    <h2>AI Productivity Kits</h2>
+    <p>Includes a PDF guide, editable Excel planner, project tracker, and a text library of prompts for study, writing, learning, and content planning. AI subscriptions are not included.</p>
+    <a class="store-detail-link" href="https://alialareed.pocketsflow.com/checkout?productId=6b245c260d03a5da58aae3be" target="_blank" rel="noopener">Get this product →</a>
+  </div>
 </section>
-
-<script>
-(() => {
-  const search = document.getElementById('productSearch');
-  const clear = document.getElementById('clearSearch');
-  const cards = [...document.querySelectorAll('.store-product-card')];
-  const chips = [...document.querySelectorAll('.category-chip')];
-  const empty = document.getElementById('noProductsFound');
-  const count = document.getElementById('storeCount');
-  let activeFilter = 'all';
-
-  function filterProducts() {
-    const term = search.value.trim().toLowerCase();
-    let visible = 0;
-    cards.forEach(card => {
-      const text = (card.dataset.search + ' ' + card.innerText).toLowerCase();
-      const matchesText = text.includes(term);
-      const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
-      const show = matchesText && matchesCategory;
-      card.hidden = !show;
-      if (show) visible++;
-    });
-    empty.hidden = visible !== 0;
-    count.textContent = visible + (visible === 1 ? ' product' : ' products');
-    clear.hidden = !term;
-  }
-
-  search.addEventListener('input', filterProducts);
-  clear.addEventListener('click', () => { search.value = ''; filterProducts(); search.focus(); });
-  chips.forEach(chip => chip.addEventListener('click', () => {
-    activeFilter = chip.dataset.filter;
-    chips.forEach(item => item.classList.toggle('active', item === chip));
-    filterProducts();
-  }));
-  filterProducts();
-})();
-</script>
 
 <section class="section">
   <p class="eyebrow">THE NOVYRA APPROACH</p>
@@ -194,10 +169,14 @@
 </section>
 
 <section id="contact" class="contact">
-  <p class="eyebrow">STAY IN THE LOOP</p>
-  <h2>Good things are<br>taking shape.</h2>
-  <p>Have a question about NOVYRA or one of our digital tools?</p>
-  <p>Contact details will be added before the store opens.</p>
+  <p class="eyebrow">STAY CONNECTED</p>
+  <h2>Make Your Next Move<br>Your Best Move.</h2>
+  <p>Discover practical digital products designed to help you organize your life, improve productivity, and achieve your goals.</p>
+  <p>Have a question or need assistance? We're here to help.</p>
+  <a class="button" href="mailto:alialareed123qwe123qwe@gmail.com">Contact NOVYRA →</a>
+  <p class="contact-email">
+    <a href="mailto:alialareed123qwe123qwe@gmail.com">alialareed123qwe123qwe@gmail.com</a>
+  </p>
   <h3>NOVYRA</h3>
   <p>SMART TOOLS. BETTER LIFE.</p>
 </section>
@@ -228,30 +207,74 @@
       </div>
     </div>
 
-     <div class="custom-player">
-  <audio id="novyraAudio" preload="metadata">
-    <source src="welcome-en.mp3" type="audio/mpeg">
-  </audio>
-
-  <button id="playBtn" class="play-btn" aria-label="Play audio">▶</button>
-
-  <div class="player-info">
-    <div class="progress-area">
-      <input id="progress" type="range" value="0" min="0" max="100">
+    <div class="custom-player">
+      <audio id="novyraAudio" preload="metadata">
+        <source src="welcome-en.mp3" type="audio/mpeg">
+      </audio>
+      <button id="playBtn" class="play-btn" aria-label="Play audio">▶</button>
+      <div class="player-info">
+        <div class="progress-area">
+          <input id="progress" type="range" value="0" min="0" max="100">
+        </div>
+        <div class="time-row">
+          <span id="currentTime">0:00</span>
+          <span id="duration">0:00</span>
+        </div>
+      </div>
     </div>
-    <div class="time-row">
-      <span id="currentTime">0:00</span>
-      <span id="duration">0:00</span>
-    </div>
-  </div>
-     </div>
 
     <div class="recorder-footer">
       SMART TOOLS. BETTER LIFE.
     </div>
   </div>
 </section>
-  <script>
+
+<script>
+(() => {
+  const search = document.getElementById('productSearch');
+  const clear = document.getElementById('clearSearch');
+  const cards = [...document.querySelectorAll('.store-product-card')];
+  const chips = [...document.querySelectorAll('.category-chip')];
+  const empty = document.getElementById('noProductsFound');
+  const count = document.getElementById('storeCount');
+  let activeFilter = 'all';
+
+  function filterProducts() {
+    const term = search.value.trim().toLowerCase();
+    let visible = 0;
+
+    cards.forEach(card => {
+      const text = (card.dataset.search + ' ' + card.innerText).toLowerCase();
+      const matchesText = text.includes(term);
+      const matchesCategory = activeFilter === 'all' || card.dataset.category === activeFilter;
+      const show = matchesText && matchesCategory;
+      card.hidden = !show;
+      if (show) visible++;
+    });
+
+    empty.hidden = visible !== 0;
+    count.textContent = visible + (visible === 1 ? ' product' : ' products');
+    clear.hidden = !term;
+  }
+
+  search.addEventListener('input', filterProducts);
+  clear.addEventListener('click', () => {
+    search.value = '';
+    filterProducts();
+    search.focus();
+  });
+
+  chips.forEach(chip => chip.addEventListener('click', () => {
+    activeFilter = chip.dataset.filter;
+    chips.forEach(item => item.classList.toggle('active', item === chip));
+    filterProducts();
+  }));
+
+  filterProducts();
+})();
+</script>
+
+<script>
 const audio = document.getElementById("novyraAudio");
 const playBtn = document.getElementById("playBtn");
 const progress = document.getElementById("progress");
@@ -265,9 +288,13 @@ function formatTime(seconds) {
   return min + ":" + String(sec).padStart(2, "0");
 }
 
-playBtn.addEventListener("click", () => {
+playBtn.addEventListener("click", async () => {
   if (audio.paused) {
-    audio.play();
+    try {
+      await audio.play();
+    } catch (error) {
+      alert("Could not play audio. Please check the MP3 file.");
+    }
   } else {
     audio.pause();
   }
@@ -287,9 +314,7 @@ audio.addEventListener("loadedmetadata", () => {
 
 audio.addEventListener("timeupdate", () => {
   currentTime.textContent = formatTime(audio.currentTime);
-  progress.value = audio.duration
-    ? (audio.currentTime / audio.duration) * 100
-    : 0;
+  progress.value = audio.duration ? (audio.currentTime / audio.duration) * 100 : 0;
 });
 
 progress.addEventListener("input", () => {
@@ -305,20 +330,8 @@ audio.addEventListener("ended", () => {
 audio.addEventListener("error", () => {
   alert("Audio file could not be loaded. Check the MP3 file name and location.");
 });
+</script>
 
-playBtn.addEventListener("click", async () => {
-  if (audio.paused) {
-    try {
-      await audio.play();
-    } catch (error) {
-      alert("Could not play audio. Please check the MP3 file.");
-    }
-  }
-});
-  
-
-  </script>
-  
 <script>
 const tasbeehCount = document.getElementById("count");
 const tasbeehTarget = document.getElementById("targetInput");
@@ -389,7 +402,7 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
   updateTasbeeh();
 }
 </script>
-  
+
 <!-- NOVYRA REVIEWS -->
 <section class="novyra-reviews" id="reviews">
   <h2>Customer Reviews</h2>
@@ -402,7 +415,6 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
   </div>
 </section>
 
-  
 <!-- NOVYRA CUSTOMER REVIEWS -->
 <section class="nx-section" id="review-form">
   <div class="nx-heading">
@@ -455,7 +467,9 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
 
     <details>
       <summary>Can I get help if I have a problem?</summary>
-      <p>You can contact NOVYRA support for assistance.</p>
+      <p>You can contact NOVYRA support at
+        <a href="mailto:alialareed123qwe123qwe@gmail.com">alialareed123qwe123qwe@gmail.com</a>.
+      </p>
     </details>
 
     <details>
@@ -578,9 +592,13 @@ if (tasbeehCount && tasbeehTarget && tasbeehTap &&
     padding: 25px 15px;
   }
 }
-  </style>
-  
-  
+</style>
+
+<script>
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
+</script>
+
 </body>
-  </html>
-  
+        </html>
+          
